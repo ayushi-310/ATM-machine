@@ -66,5 +66,4 @@ This project demonstrates:
 * Admin panel
 
 ## Author
-
 **Ayushi Soni**
